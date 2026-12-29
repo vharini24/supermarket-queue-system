@@ -3,4 +3,4 @@ from app.core import config
 
 
 def predict_seconds(items: int) -> int:
-    return config.BASE_SECONDS + items * config.SECONDS_PER_ITEM
+    return round(config.BASE_SECONDS + items * config.SECONDS_PER_ITEM)
